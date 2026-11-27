@@ -43,6 +43,7 @@ vim.pack.add({
 	'https://github.com/nvim-lualine/lualine.nvim',
 	'https://github.com/vimpostor/vim-tpipeline',
 	'https://github.com/kawre/leetcode.nvim',
+	'https://github.com/windwp/nvim-autopairs',
 })
 
 require('config.plugins.mason')
@@ -61,3 +62,4 @@ require('config.plugins.smearcursor')
 require('config.plugins.lualine')
 require('config.plugins.tpipeline')
 require('config.plugins.leetcode')
+require('config.plugins.autopairs')
