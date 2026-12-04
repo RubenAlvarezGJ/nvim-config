@@ -46,6 +46,7 @@ vim.pack.add({
 	'https://github.com/windwp/nvim-autopairs',
 	'https://github.com/maximilianlloyd/ascii.nvim',
 	'https://github.com/nvimdev/dashboard-nvim',
+	{ src = 'https://github.com/saghen/blink.cmp',              version = vim.version.range('1.*') },
 })
 
 require('config.plugins.mason')
@@ -66,3 +67,4 @@ require('config.plugins.tpipeline')
 require('config.plugins.leetcode')
 require('config.plugins.autopairs')
 require('config.plugins.dashboard')
+require('config.plugins.blink')

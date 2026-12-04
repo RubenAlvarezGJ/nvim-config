@@ -15,7 +15,7 @@ vim.lsp.config('clangd', {
 		'--clang-tidy',
 		'--header-insertion=iwyu',
 		'--completion-style=detailed',
-		'--function-arg-placeholders=true',
+		'--function-arg-placeholders=0',
 	},
 })
 vim.lsp.enable('clangd')
